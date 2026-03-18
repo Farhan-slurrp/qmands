@@ -2,6 +2,9 @@
 
 `qmands` is a Go TUI that treats your terminal like a chatbox and queues commands while one is running.
 
+<img width="2470" height="732" alt="image" src="https://github.com/user-attachments/assets/94e8cccd-835d-4105-9b2d-011b2f687fc5" />
+
+
 ## Features
 
 - FIFO command queue
