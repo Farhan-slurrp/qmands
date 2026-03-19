@@ -24,12 +24,14 @@ go run ./cmd/qmands
 ## Keys
 
 - `Enter`: queue command
-- `Tab`: toggle mode for next command
+- `?`: toggle key help
+- `Ctrl+T`: toggle mode for next command
 - `Up/Down`: select job
-- `PgUp` / `PgDn`: scroll queue page
-- `Ctrl+Up` / `Ctrl+Down`: scroll output line
+- Mouse wheel over queue/output: scroll that pane
+- `PgUp` / `PgDn` (or `PageUp` / `PageDown`, `Ctrl+B` / `Ctrl+F`): scroll output page
 - `Home` / `End`: jump output top/bottom
-- `Mouse wheel`: scroll output
+- Drag-select in queue/output: auto-copy selection on mouse release
+- `Ctrl+Y`: copy selected job output fallback
 - `Ctrl+D`: delete selected pending job
 - `Ctrl+R`: retry selected completed/failed/canceled job
 - `Ctrl+C`: cancel running job (or quit if idle)
